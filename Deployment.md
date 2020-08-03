@@ -6,7 +6,7 @@ Note: this section only include deployment guide, for detailed configuration, pl
 
 #### Using environment variable
 
-- We provide a example `docker-compose.yml` file, which use environment config methods.
+- We provide a example  [`docker-compose.yml`](https://github.com/forewing/goldennum/blob/master/docker-compose.yml) file, which use environment config methods.
 
 - Edit `.env` file.
 
