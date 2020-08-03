@@ -1,3 +1,11 @@
-# Welcome to the goldennum wiki!
+## Welcome to the goldennum wiki!
 
-## Content
+# Content
+
+- [API Specification](https://github.com/forewing/goldennum/wiki/API-Spec)
+
+- [Configuration](https://github.com/forewing/goldennum/wiki/Configuration)
+
+- [Deployment](https://github.com/forewing/goldennum/wiki/Deployment)
+
+- [Development Guide](https://github.com/forewing/goldennum/wiki/Development-Guide)
