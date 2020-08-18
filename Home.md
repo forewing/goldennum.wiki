@@ -9,3 +9,5 @@
 - [Deployment](https://github.com/forewing/goldennum/wiki/Deployment)
 
 - [Development Guide](https://github.com/forewing/goldennum/wiki/Development-Guide)
+
+- [Participation Guide](https://github.com/forewing/goldennum/wiki/Participation-Guide)
