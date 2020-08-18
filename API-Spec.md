@@ -114,3 +114,12 @@ type RoomHistory struct {
 
 
 ## Admin API
+
+> Please refer to the code.
+
+```go
+POST("/room", views.RoomCreate)
+DELETE("/room/:roomid", views.RoomStop)
+PUT("/room/:roomid", views.RoomStart)
+// PATCH("/room/:roomid", views.RoomUpdate) // Not supported now
+```
