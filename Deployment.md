@@ -49,6 +49,8 @@ volumes:
   - REAL_PATH/sqlite3.db:/app/sqlite3.db
 ```
 
+> You may need to create `REAL_PATH/sqlite3.db` as an empty file first to prevent docker create it as a directory.
+
 #### mysql
 
 - Mysql is linked to server as host `db` and listening at `3306`, you may set DB_ADDR to `db:3306`
