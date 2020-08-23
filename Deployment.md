@@ -65,6 +65,6 @@ volumes:
 
 ## From Binary
 
-- Get a copy of the server binary matching your OS/Arch
+- Get a copy of the server binary matching your OS/Arch from [Release Page](https://github.com/forewing/goldennum/releases/latest).
 
 - Run the binary
