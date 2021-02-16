@@ -2,7 +2,7 @@
 
 # Content
 
-- [API Specification](https://github.com/forewing/goldennum/wiki/API-Spec)
+- [API Specification](https://github.com/forewing/goldennum/wiki/API-Specification)
 
 - [Configuration](https://github.com/forewing/goldennum/wiki/Configuration)
 
