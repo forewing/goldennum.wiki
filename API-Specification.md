@@ -62,8 +62,9 @@ type RoomHistory struct {
     - Get room sync info of `roomid`
     - Req: `roomid int`
     - Rsp:
-        - `float` seconds before room's next tick if room exist and opened.
-        - `string` as error message and 404 if room not found or closed. 
+        - `float` with positive value, seconds before room's next tick if room exist and opened.
+        - `float` with negative value, if room stopped.
+        - `string` as error message and 404 if room not found.
 
 - POST `/users/{roomid}`
     - Create a user of room `roomid`
